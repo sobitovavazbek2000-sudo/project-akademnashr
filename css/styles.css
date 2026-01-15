@@ -1,0 +1,25 @@
+.site-header{
+  background-color: #fff;
+}
+
+.sitenav-list{
+  list-style: none;
+}
+
+.sitenav{
+font-size: 13px;
+font-weight: 500;
+line-height: 15px;
+text-transform: uppercase;
+letter-spacing: 1px;
+color: #000;
+text-decoration: none;
+}
+
+.main-link{
+font-size: 13px;
+line-height: 15px;
+background-color: #ff7500;
+color: #fff;
+text-decoration: none;
+}
